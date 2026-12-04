@@ -1,0 +1,4 @@
+- [ ] Download and process provided icon images (Square rounded & Circular)
+- [ ] Place icon assets into mipmap resource directories (`ic_launcher` and `ic_launcher_round`)
+- [ ] Update `SplashActivity.kt` to use the icon asset instead of the emoji placeholder
+- [ ] Build and verify with `app:assembleDebug`
