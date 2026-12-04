@@ -1482,14 +1482,14 @@ fun SpotlightHeroCard(
             .focusable()
             .clickable { onClick() },
         shape = RoundedCornerShape(24.dp),
-        border = BorderStroke(2.2.dp, if (active) Color.White else Color(0x99FFFFFF)),
+        border = null,
         colors = CardDefaults.cardColors(containerColor = Color.Transparent),
         elevation = CardDefaults.cardElevation(defaultElevation = if (active) 12.dp else 6.dp)
     ) {
         Box(
             modifier = Modifier
                 .fillMaxSize()
-                .background(Color(0xFFF7A23B))
+                .background(Color(0xFFE58E26))
                 .padding(12.dp)
         ) {
             // Header tag "SPOTLIGHT" at top-left
